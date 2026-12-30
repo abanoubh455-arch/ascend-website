@@ -270,3 +270,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--electric)}
 .gate .hero-ctas{justify-content:center}
 [hidden]{display:none!important}
 @media(max-width:420px){.nav-actions .acct-link{padding:8px 10px}}
+.card.wide{grid-column:span 2}
+.cta-card{background:linear-gradient(135deg,rgba(9,116,229,.28),rgba(2,25,76,.8));border-color:rgba(9,116,229,.55)}
+@media(max-width:960px){.card.wide{grid-column:auto}}
