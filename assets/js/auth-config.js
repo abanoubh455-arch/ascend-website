@@ -1,7 +1,7 @@
 window.ASCEND_AUTH = {
   requireLogin: true,
   firebase: {
-    apiKey: "AIzaSyBbf7XhVbImGR8E76O6fPNq04ex1lCC8Co",
+    apiKey: "AIzaSyBbf7XhVbImGR8E76O6fPNq04ex1lCC8Co
     authDomain: "ascend-website-f5001.firebaseapp.com",
     projectId: "ascend-website-f5001",
     storageBucket: "ascend-website-f5001.firebasestorage.app",
