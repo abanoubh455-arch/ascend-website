@@ -21,3 +21,20 @@ window.ASCEND_AUTH = {
 
 // PASTE BELOW (the "const firebaseConfig = { ... };" block from Firebase):
 
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyBbf7XhVbImGR8E76O6fPNq04ex1lCC8Co",
+  authDomain: "ascend-website-f5001.firebaseapp.com",
+  projectId: "ascend-website-f5001",
+  storageBucket: "ascend-website-f5001.firebasestorage.app",
+  messagingSenderId: "559745454977",
+  appId: "1:559745454977:web:f5765589a5b2aa188dce80"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
