@@ -1,7 +1,9 @@
 /* ASCEND accounts: sign up, sign in, Google sign-in, password reset (Firebase Authentication). */
 {
   const SET = window.ASCEND_AUTH || {};
-  const cfg = SET.firebase || {};
+  // Either the four fields in auth-config.js, or the whole "const firebaseConfig = {...}" block pasted at its end.
+  const pasted = (typeof firebaseConfig !== "undefined" && firebaseConfig) || null; // eslint-disable-line no-undef
+  const cfg = (SET.firebase && SET.firebase.apiKey) ? SET.firebase : (pasted || {});
   const ON = !!(cfg.apiKey && cfg.authDomain && cfg.projectId);
   const PREVIEW = document.body.dataset.preview === "1";
   const SDK = "https://cdn.jsdelivr.net/npm/firebase@10.12.2/";
